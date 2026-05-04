@@ -1,6 +1,6 @@
     <nav>
         @for (part of pathArr; track $index) {
-            @if($index == pathArr.length - 1 ){
+            @if($index === pathArr.length - 1 ){
                 <span>{{part}}</span>
             } @else {
                 <a routerLink="">{{part}}</a>

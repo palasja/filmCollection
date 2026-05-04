@@ -1,4 +1,4 @@
-<article class="card" (click)="onDetailClick(film.id, film.title)" [style.border]="film.isFavorite ? '2px solid red' : 'black'">
+<article tabindex="1" class="card" (click)="onDetailClick(film.id, film.title)" (keyup.enter)="onDetailClick(film.id, film.title)" [style.border]="film.isFavorite ? '2px solid red' : 'black'">
     <div><img [src]="film.posterUrl" alt="{{film.title}}" /></div>
     <p>{{film.title}}</p>
     <p>{{film.year}}</p>

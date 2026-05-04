@@ -8,6 +8,6 @@
     <p>{{film?.rating}}</p>
     <p>{{film?.duration | filmTimePipe}}</p>
     <p>{{film?.description}}</p>
-    <img [src]=film?.posterUrl />
+    <img [src]=film?.posterUrl alt="{{film?.title}}"/>
     <p>{{film?.isFavorite}}</p>
 </section>

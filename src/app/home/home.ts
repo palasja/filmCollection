@@ -1,4 +1,4 @@
-import { Component, inject, output } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { Film } from '../film';
 import { FilmService } from '../film-service';
 

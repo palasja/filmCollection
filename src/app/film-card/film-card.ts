@@ -1,4 +1,4 @@
-import { Component, inject, Input, input, output } from '@angular/core';
+import { Component, inject, Input, output } from '@angular/core';
 import { FilmService } from '../film-service';
 import { Film } from '../film';
 import { Router } from '@angular/router';
@@ -11,21 +11,18 @@ import { Router } from '@angular/router';
 })
 export class FilmCard {
   service = inject(FilmService);
-  onFilmChanged = output<{title: string}>(); 
+  private router = inject(Router);
+  outFilmChanged = output<{title: string}>(); 
 
   @Input({ required: true }) film!: Film;
 
   onDetailClick(id: number, title: string) {
-    this.onFilmChanged.emit({title: title});
+    this.outFilmChanged.emit({title: title});
     this.router.navigate([`/detail/${id}`]);
   }
 
   onTogleFavorite = (event: Event, id: number) => {
     event.stopPropagation();
     this.service.togleFavorit(id);
-  }
-
-  constructor(private router: Router){
-
   }
 }

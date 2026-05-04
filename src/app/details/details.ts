@@ -1,4 +1,4 @@
-import { Component, inject, Input } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { Film } from '../film';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { FilmService } from '../film-service';

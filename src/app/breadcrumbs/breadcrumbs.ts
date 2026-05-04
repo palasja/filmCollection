@@ -1,6 +1,5 @@
-import { AfterContentInit, Component, effect, inject } from '@angular/core';
-import {ActivatedRoute, RouterLink} from '@angular/router';
-import { routes } from '../app.routes';
+import { Component, effect, inject } from '@angular/core';
+import { RouterLink} from '@angular/router';
 import { FilmService } from '../film-service';
 
 @Component({
