@@ -1,0 +1,15 @@
+<div>
+    <form>
+        <input type="search" placeholder="Serch..." appAutofocus #filter (input)="filterList(filter.value)"/>
+    </form>
+</div>
+<section class="cardContainer">
+    @if(filmList && filmList.length > 0){
+        @for( film of filmList; track film.id ){
+            <app-film-card [film]="film" (onFilmChanged)="breadcumbsChange($event)"/>
+        }
+    } @else{
+        <h2>Nothing found</h2>
+    }
+
+</section>

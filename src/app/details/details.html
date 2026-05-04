@@ -1,0 +1,13 @@
+<div>
+    <a routerLink="">Back</a>
+</div>
+<section>
+    <p>{{film?.title}}</p>
+    <p>{{film?.year}}</p>
+    <p>{{film?.genre}}</p>
+    <p>{{film?.rating}}</p>
+    <p>{{film?.duration | filmTimePipe}}</p>
+    <p>{{film?.description}}</p>
+    <img [src]=film?.posterUrl />
+    <p>{{film?.isFavorite}}</p>
+</section>
