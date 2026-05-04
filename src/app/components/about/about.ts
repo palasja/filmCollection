@@ -1,5 +1,5 @@
 import { Component, inject } from '@angular/core';
-import { FilmService } from '../film-service';
+import { FilmService } from '../../services/film-service';
 
 @Component({
   selector: 'app-about',

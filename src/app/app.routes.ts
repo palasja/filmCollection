@@ -1,7 +1,7 @@
 import { Routes } from '@angular/router';
-import { Home } from './home/home';
-import { Details } from './details/details';
-import { About } from './about/about';
+import { Home } from './components/home/home';
+import { Details } from './components/details/details';
+import { About } from './components/about/about';
 
 export const routes: Routes = [
     {

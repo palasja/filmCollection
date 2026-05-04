@@ -1,9 +1,8 @@
 import { Component, inject } from '@angular/core';
-import { Film } from '../film';
-import { FilmService } from '../film-service';
-
-import { Autofocus } from '../autofocus';
+import { Film } from '../../intrerfaces/film';
+import { FilmService } from '../../services/film-service';
 import { FilmCard } from "../film-card/film-card";
+import { Autofocus } from '../../directives/autofocus/autofocus';
 
 @Component({
   selector: 'app-home',

@@ -1,5 +1,6 @@
 import { computed, Injectable, signal } from '@angular/core';
-import { Film } from './film';
+import { Film } from '../intrerfaces/film';
+
 
 @Injectable({
   providedIn: 'root',

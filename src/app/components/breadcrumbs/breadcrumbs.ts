@@ -1,6 +1,7 @@
 import { Component, effect, inject } from '@angular/core';
 import { RouterLink} from '@angular/router';
-import { FilmService } from '../film-service';
+import { FilmService } from '../../services/film-service';
+
 
 @Component({
   selector: 'app-breadcrumbs',

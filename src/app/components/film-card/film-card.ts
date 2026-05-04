@@ -1,6 +1,6 @@
 import { Component, inject, Input, output } from '@angular/core';
-import { FilmService } from '../film-service';
-import { Film } from '../film';
+import { FilmService } from '../../services/film-service';
+import { Film } from '../../intrerfaces/film';
 import { Router } from '@angular/router';
 
 @Component({

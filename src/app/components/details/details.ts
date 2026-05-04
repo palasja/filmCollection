@@ -1,8 +1,9 @@
 import { Component, inject } from '@angular/core';
-import { Film } from '../film';
+import { Film } from '../../intrerfaces/film';
 import { ActivatedRoute, RouterLink } from '@angular/router';
-import { FilmService } from '../film-service';
-import { FilmTimePipePipe } from "../film-time-pipe-pipe";
+import { FilmService } from '../../services/film-service';
+import { FilmTimePipePipe } from '../../pipes/film-time-pipe-pipe';
+
 
 @Component({
   selector: 'app-details',
