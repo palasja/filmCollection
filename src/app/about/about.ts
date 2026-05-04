@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { FilmService } from '../film-service';
 
 @Component({
   selector: 'app-about',
@@ -6,4 +7,11 @@ import { Component } from '@angular/core';
   templateUrl: './about.html',
   styleUrl: './about.css',
 })
-export class About {}
+export class About {
+  service = inject(FilmService);
+
+  constructor(){
+    this.service.breadcrumbs.set(['About']);
+    console.log(this.service.breadcrumbs());
+  }
+}

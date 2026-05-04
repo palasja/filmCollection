@@ -12,6 +12,4 @@ import { Breadcrumbs } from "./breadcrumbs/breadcrumbs";
 })
 export class App {
   protected readonly title = signal('filmCollection');
-
-  
 }

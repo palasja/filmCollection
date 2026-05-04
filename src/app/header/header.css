@@ -1,0 +1,25 @@
+.header{
+    display: flex;
+    align-items: center;
+    padding: 20px 100px;
+}
+.projName :hover, .link :hover{
+    color: rgb(17, 122, 87);
+}
+.projName{
+    margin: 0;
+}
+.link{
+    font-size: 1.5rem;
+    color: rgb(10, 51, 37);
+}
+ .link :hover{
+    color: rgb(6, 184, 124);
+}
+.nav{
+    margin-left: 50px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+
+}

@@ -25,12 +25,11 @@ export class Home {
   }
 
   breadcumbsChange = (eventData: { title: string}) => {
-    this.service.breadcrumbs.update(arr => [...arr, eventData.title]);
-    console.log(this.service.breadcrumbs());
+    this.service.breadcrumbs.update(arr =>  [...arr, eventData.title ]);
   }
   constructor(){
     this.filmList = this.service.getAllFilms();
-console.log(this.service.breadcrumbs());
+
     this.service.breadcrumbs.set(['Home'])
   }
 

@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { AfterContentInit, Component, effect, inject } from '@angular/core';
 import {ActivatedRoute, RouterLink} from '@angular/router';
 import { routes } from '../app.routes';
 import { FilmService } from '../film-service';
@@ -11,9 +11,10 @@ import { FilmService } from '../film-service';
 })
 export class Breadcrumbs {
   service = inject(FilmService);
-  // pathArr: string[] = this.service.breadcrumbs();
-  pathArr: string[] = [];
-  constructor(){
-    this.pathArr = this.service.breadcrumbs();
+  pathArr: string []= [];
+  constructor() {
+    effect(() => {
+     this.pathArr = this.service.breadcrumbs();
+    });
   }
 }
